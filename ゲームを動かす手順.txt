@@ -1,0 +1,26 @@
+-----『1. Arduino』-----
+1. Arduino「sketchIMU_p2.ino」を開く
+2. PCにM5StickCPlus2を繋げる
+3. 上部メニューバー → ツール → ポートを、M5Stickを繋げているUSB接続先に設定する
+4. ボードをM5Stickに設定
+5. 書き込みを実行
+6. 完了すると(充電があれば)USBを外しても、M5Stickが起動したままになる
+
+
+-----『2. M5StickC Plus2の接続』-----
+1. PC側でM5StickをBluetooth接続する(既にペアリングされている場合は、一度解除してから再登録)
+
+
+-----『3. main.cpp』-----
+1. ファイルパス「MizunoTerm_Game_2.0 → external → main.cpp」を開く
+2. ターミナルで「td (main.cppへのファイルパス)」を実行し、ファイルに移動
+3. 「g++ -O3 main.cpp -std=c++11 -framework OpenGL -framework GLUT -Wno-deprecated」を入力してコンパイル
+4. 「./a.out」を実行
+5. 黒い背景に赤い図形が描かれた実行結果が出力される
+6. M5Stickを動かすと、赤い図形が動く
+7. 「MizunoTerm_Game_2.0 → external → data.txt」のファイル内の値が変わっていることを確認
+8. 準備OK
+
+
+-----『4. Unity』-----
+1. Run(ゲームを実行)すると、M5Stickに連動して動く
